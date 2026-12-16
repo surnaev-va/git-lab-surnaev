@@ -21,3 +21,13 @@ if search_firm in d:
     print(search_firm, d[search_firm])
 else:
     print('Такой фирмы нет')
+
+# Задание 3: поменять местами ключи и значения
+new = {}
+for firm, year in d.items():
+    if year not in new:
+        new[year] = []
+    new[year].append(firm)
+
+for year, firm_list in new.items():
+    print(year, firm_list)
