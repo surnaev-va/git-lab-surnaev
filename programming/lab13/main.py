@@ -8,3 +8,16 @@ d = {
     'Альфа Банк': 2004,
     'Кока-Кола': 1958
 }
+
+# Задание 2: список ключей, построчный вывод и поиск фирмы
+d_list = list(d.keys())
+print(d_list)
+
+for firm, year in d.items():
+    print(firm, year)
+
+search_firm = input('Введите название фирмы: ')
+if search_firm in d:
+    print(search_firm, d[search_firm])
+else:
+    print('Такой фирмы нет')
