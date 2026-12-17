@@ -15,3 +15,13 @@ x = float(input('Введите значение x: '))
 n = float(input('Введите значение n: '))
 z = math.log(abs(b * (x ** 3) + 1.8))
 print('Переменная z равна:', z)
+if a ** 3 < x <= b:
+    y = math.log(abs(b * z * x)) + z * (a ** 2.5)
+    b1 = 'первой'
+elif x > b:
+    y = a * (x ** 2) + b * (z ** a) + (math.sin(z * x)) ** 2
+    b1 = 'второй'
+else:
+    y = math.cos(a * x + b) + math.log(abs(z * x))
+    b1 = 'третьей'
+print('Вычисления проводились по ветви:', b1, y)
