@@ -11,14 +11,15 @@ d = {
 
 # Задание 2: список ключей, построчный вывод и поиск фирмы
 d_list = list(d.keys())
-print(d_list)
+print('Список всех ключей:', d_list)
 
+print('\nСодержимое словаря:')
 for firm, year in d.items():
-    print(firm, year)
+    print(f'{firm}: {year}')
 
-search_firm = input('Введите название фирмы: ')
+search_firm = input('\nВведите название фирмы для поиска: ')
 if search_firm in d:
-    print(search_firm, d[search_firm])
+    print(f'Год основания {search_firm}: {d[search_firm]}')
 else:
     print('Такой фирмы нет')
 
@@ -29,5 +30,6 @@ for firm, year in d.items():
         new[year] = []
     new[year].append(firm)
 
+print('\nИнвертированный словарь (год -> фирмы):')
 for year, firm_list in new.items():
-    print(year, firm_list)
+    print(f'{year}: {firm_list}')
