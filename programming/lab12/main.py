@@ -65,3 +65,35 @@ for j in range(7):
 
 if flag == 0:
     print('Рассмотрен весь двумерный массив')
+
+# Задание 3: сравнение элементов строк с главной диагональю
+n = int(input('Введите размер матрицы n: '))
+m = []
+x = []
+total_sum = 0
+print('Введите элементы матрицы:')
+
+for i in range(n):
+    r = []
+    for j in range(n):
+        num = int(input(f'Элемент [{i}][{j}]: '))
+        r.append(num)
+        total_sum = total_sum + num
+    m.append(r)
+
+for i in range(n):
+    m_ii = m[i][i]
+    flag = True
+    for j in range(n):
+        if i != j:
+            if m_ii <= m[i][j]:
+                flag = False
+    if flag == True:
+        x.append(1)
+    else:
+        x.append(0)
+
+for i in range(n):
+    print(m[i])
+print(total_sum)
+print(x)
