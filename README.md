@@ -2,9 +2,11 @@
 
 * **Автор:** Сурнаев Вадим Петрович
 * **Группа:** ФМ-11-26
-Статус проекта: основная стабильная версия (ветка main)
-Статус проекта: активная разработка (ветка feature)
+* **Статус проекта:** основная стабильная версия
+
+## Сайт проекта (GitHub Pages)
+https://github.io
 
 ## Пройденные онлайн-курсы
-1. [Основы Git и GitHub (Stepik — сертификат с отличием)](certificates/course-1.pdf)
-2. [Система контроля версий. Git/Gitlab (Stepik — подтверждение прохождения 100%)](certificates/course-2.png)
+1. [Основы Git и GitHub (Stepik)](certificates/course-1.pdf)
+2. [Система контроля версий. Git/Gitlab (Stepik)](certificates/course-2.png)
