@@ -8,7 +8,7 @@ for i in range(10):
     y = random.randint(0, 10)
     z = random.randint(0, 10)
     m.append([x, y, z])
-print(m)
+print('Массив координат:', m)
 
 count = 0
 k = []
@@ -16,22 +16,18 @@ r1 = float(input('Внутренний радиус: '))
 r2 = float(input('Внешний радиус: '))
 
 for i in range(10):
-    x = m[i][0]
-    y = m[i][1]
-    z = m[i][2]
+    x, y, z = m[i][0], m[i][1], m[i][2]
     d = math.sqrt(x ** 2 + y ** 2 + z ** 2)
     if r1 < d < r2:
         k.append(i + 1)
         count += 1
 
-print(k, count)
+print('Номера строк:', k, 'Количество:', count)
 
 # Задание 2: разность максимума и минимума по столбцам матрицы 3x7
 m = []
 for i in range(3):
-    r = []
-    for j in range(7):
-        r.append(random.randint(1, 50))
+    r = [random.randint(1, 50) for j in range(7)]
     m.append(r)
 
 for i in range(3):
@@ -41,25 +37,13 @@ t = random.randint(10, 20)
 flag = 0
 
 for j in range(7):
-    x1 = m[0][j]
-    x2 = m[1][j]
-    x3 = m[2][j]
-    if x1 >= x2 and x1 >= x3:
-        max1 = x1
-    elif x2 >= x1 and x2 >= x3:
-        max1 = x2
-    else:
-        max1 = x3
-    if x1 <= x2 and x1 <= x3:
-        min1 = x1
-    elif x2 <= x1 and x2 <= x3:
-        min1 = x2
-    else:
-        min1 = x3
+    x1, x2, x3 = m[0][j], m[1][j], m[2][j]
+    max1 = max(x1, x2, x3)
+    min1 = min(x1, x2, x3)
     d = max1 - min1
-    print('Столбец', j, d)
+    print('Столбец', j, 'разность:', d)
     if d > t:
-        print(d)
+        print('Превышен порог T:', d)
         flag = 1
         break
 
@@ -78,22 +62,18 @@ for i in range(n):
     for j in range(n):
         num = int(input(f'Элемент [{i}][{j}]: '))
         r.append(num)
-        total_sum = total_sum + num
+        total_sum += num
     m.append(r)
 
 for i in range(n):
     m_ii = m[i][i]
     flag = True
     for j in range(n):
-        if i != j:
-            if m_ii <= m[i][j]:
-                flag = False
-    if flag == True:
-        x.append(1)
-    else:
-        x.append(0)
+        if i != j and m_ii <= m[i][j]:
+            flag = False
+    x.append(1 if flag else 0)
 
 for i in range(n):
     print(m[i])
-print(total_sum)
-print(x)
+print('Сумма элементов:', total_sum)
+print('Массив X:', x)
